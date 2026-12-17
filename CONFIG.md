@@ -9,8 +9,6 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/inc/app"
 
 ## Instagram Variant:
 - https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-439-0-0-37-89-release/instagram-439-0-0-37-89-21-android-apk-download/
-## Twitter Variant:
-- https://www.apkmirror.com/apk/x-corp/twitter/x-12-11-0-release-0-release/x-12-11-0-release-0-android-apk-download/
 
 > [!WARNING]
 > When a patch name itself contains a single quote, double it inside the string (e.g. 'Hide ''Get Music Premium''').
@@ -99,8 +97,6 @@ dev.Piko=v2.0.0            // dev-only pin (dev otherwise auto-detects)
 Instagram=435.0.0.37.76
 dev.Instagram=435.0.0.37.89  // dev needs a newer Instagram compatible with v2.0.0
 Instagram-Clone=435.0.0.37.89
-
-Twitter=12.11.0-release.0
 ```
 
 Keys:

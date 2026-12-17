@@ -1,6 +1,6 @@
 # Piko Magisk Module
 
-KernelSU/Magisk supported modules for [Crimera Piko](https://github.com/crimera/piko) (Instagram, Twitter)
+KernelSU/Magisk supported modules for [Crimera Piko](https://github.com/crimera/piko) (Instagram)
 
 # Why?
 
@@ -12,7 +12,7 @@ I hate patching the APK on my phone every time
 
 Get the [latest CI release](https://github.com/NullCode1337/piko-magisk-module/releases).
 
-Use [**zygisk-detach**](https://github.com/j-hc/zygisk-detach) to detach Instagram and Twitter from Play Store as you are using magisk modules. 
+Use [**zygisk-detach**](https://github.com/j-hc/zygisk-detach) to detach Instagram from Play Store as you are using magisk modules. 
 
 ## If you are having trouble with the classic mount method of the modules
 such as,

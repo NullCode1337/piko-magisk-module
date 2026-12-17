@@ -727,10 +727,7 @@ build_rv() {
 		p_patcher_args+=("-f")
 	else
 		version=$version_mode
-		# Do not force compatibility for pinned versions. A single bundle can
-		# contain patches for several variants sharing a package name (e.g.
-		# NewX and old X on com.twitter.android); forcing would apply the
-		# wrong variant's patches. Use `force = true` for unsupported pins.
+		# Do not force compatibility for pinned versions. Use `force = true` for unsupported pins.
 	fi
 	if [ $get_latest_ver = "true" ]; then
 		pkgvers=$(get_"${dl_from}"_vers)

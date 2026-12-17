@@ -10,17 +10,6 @@ channel = "dev" # affects release names (e.g. 'piko-dev') and scopes auto-update
 # Add 'Piko=<tag>' to the binaries body to pin a specific pre-release instead
 # of always pulling the latest.
 
-[Twitter]
-patches-source = "crimera/piko"
-cli-source = "MorpheApp/morphe-cli"
-rv-brand = "Piko"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/x-corp/twitter/"
-uptodown-dlurl = "https://twitter.en.uptodown.com/android"
-direct-dlurl = "https://github.com/NullCode1337/piko-magisk-module/releases/download/binaries/com.twitter.android-{version}-all.apkm"
-build-mode = "both"
-version = "auto-from-binaries"
-#include-stock = "split"
-
 [Instagram]
 cli-source = "MorpheApp/morphe-cli"
 patches-source = "crimera/piko"
